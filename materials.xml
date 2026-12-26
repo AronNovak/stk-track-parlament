@@ -1,0 +1,124 @@
+<?xml version="1.0"?>
+<materials>
+  <material name="pa_grass.png" max-speed="0.7" slowdown-time="1.0"/>
+  <material name="pa_litter.png" max-speed="0.6" slowdown-time="1.0"/>
+  <material name="pa_flowers.png" max-speed="0.6" slowdown-time="1.0"/>
+  <material name="pa_hillside.png" max-speed="0.6" slowdown-time="1.0"/>
+  <material name="pa_farmland.png" max-speed="0.6" slowdown-time="1.0"/>
+  <material name="pa_urban.png" max-speed="0.8" slowdown-time="1.0"/>
+  <material name="pa_rock.png" ignore="Y"/>
+  <material name="pa_foliage.png" shader="alphatest" backface-culling="n" ignore="Y"/>
+  <material name="pa_foliage_dark.png" shader="alphatest" backface-culling="n" ignore="Y"/>
+  <material name="pa_foliage_light.png" shader="alphatest" backface-culling="n" ignore="Y"/>
+  <material name="pa_pine.png" shader="alphatest" backface-culling="n" ignore="Y"/>
+  <material name="pa_railing.png" shader="alphatest" backface-culling="n"/>
+  <material name="pa_balustrade.png" shader="alphatest" backface-culling="n"/>
+  <material name="pa_flame.png" shader="additive" backface-culling="n" ignore="Y"/>
+  <material name="pa_hedge.png" ignore="Y"/>
+  <material name="pa_checker.png" ignore="Y"/>
+  <material name="pa_banner.png" ignore="Y"/>
+  <material name="pa_hallsign.png" ignore="Y"/>
+  <material name="pa_rail.png" ignore="Y"/>
+  <material name="pa_tramway.png" ignore="Y"/>
+  <material name="pa_wake.png" shader="additive" backface-culling="n" ignore="Y"/>
+  <material name="pa_wheel.png" shader="alphatest"/>
+  <material name="pa_bogie.png" shader="alphatest" backface-culling="n"/>
+  <material name="pa_flag_hu.png" backface-culling="n" ignore="Y"/>
+  <material name="pa_pool.png" ignore="Y"/>
+  <material name="pa_board.png" ignore="Y"/>
+  <material name="pa_lake.png" ignore="Y"/>
+  <material name="pa_water.png" reset="Y" water-splash="Y">
+    <sfx filename="splash.ogg" min_speed="5.00" max_speed="15.00" min_pitch="0.80" max_pitch="1.20" positional="true" rolloff="0.10"/>
+  </material>
+  <material name="pa_riverbed.png" reset="Y"/>
+  <material name="pa_boost.png">
+    <zipper duration="2.5" max-speed-increase="10.0" fade-out-time="2.0" speed-gain="8.0" min-speed="-1.0"/>
+  </material>
+  <material name="pa_sign_0.png" ignore="Y"/>
+  <material name="pa_sign_1.png" ignore="Y"/>
+  <material name="pa_sign_2.png" ignore="Y"/>
+  <material name="pa_sign_3.png" ignore="Y"/>
+  <material name="pa_sign_4.png" ignore="Y"/>
+  <material name="pa_sign_5.png" ignore="Y"/>
+  <material name="pa_sign_6.png" ignore="Y"/>
+  <material name="pa_sign_7.png" ignore="Y"/>
+  <material name="pa_sign_8.png" ignore="Y"/>
+  <material name="pa_sign_9.png" ignore="Y"/>
+  <material name="pa_sign_10.png" ignore="Y"/>
+  <material name="pa_sign_11.png" ignore="Y"/>
+  <material name="pa_sign_12.png" ignore="Y"/>
+  <material name="pa_sign_13.png" ignore="Y"/>
+  <material name="pa_sign_14.png" ignore="Y"/>
+  <material name="pa_sign_15.png" ignore="Y"/>
+  <material name="pa_sign_16.png" ignore="Y"/>
+  <material name="pa_sign_17.png" ignore="Y"/>
+  <material name="pa_sign_18.png" ignore="Y"/>
+  <material name="pa_sign_19.png" ignore="Y"/>
+  <material name="pa_sign_20.png" ignore="Y"/>
+  <material name="pa_sign_21.png" ignore="Y"/>
+  <material name="pa_sign_22.png" ignore="Y"/>
+  <material name="pa_sign_23.png" ignore="Y"/>
+  <material name="pa_sign_24.png" ignore="Y"/>
+  <material name="pa_sign_25.png" ignore="Y"/>
+  <material name="pa_sign_26.png" ignore="Y"/>
+  <material name="pa_sign_27.png" ignore="Y"/>
+  <material name="pa_sign_28.png" ignore="Y"/>
+  <material name="pa_sign_29.png" ignore="Y"/>
+  <material name="pa_sign_30.png" ignore="Y"/>
+  <material name="pa_sign_31.png" ignore="Y"/>
+  <material name="pa_sign_32.png" ignore="Y"/>
+  <material name="pa_sign_33.png" ignore="Y"/>
+  <material name="pa_sign_34.png" ignore="Y"/>
+  <material name="pa_sign_35.png" ignore="Y"/>
+  <material name="pa_sign_36.png" ignore="Y"/>
+  <material name="pa_sign_37.png" ignore="Y"/>
+  <material name="pa_sign_38.png" ignore="Y"/>
+  <material name="pa_sign_39.png" ignore="Y"/>
+  <material name="pa_sign_40.png" ignore="Y"/>
+  <material name="pa_sign_41.png" ignore="Y"/>
+  <material name="pa_sign_42.png" ignore="Y"/>
+  <material name="pa_sign_43.png" ignore="Y"/>
+  <material name="pa_sign_44.png" ignore="Y"/>
+  <material name="pa_sign_45.png" ignore="Y"/>
+  <material name="pa_sign_46.png" ignore="Y"/>
+  <material name="pa_sign_47.png" ignore="Y"/>
+  <material name="pa_sign_48.png" ignore="Y"/>
+  <material name="pa_sign_49.png" ignore="Y"/>
+  <material name="pa_sign_50.png" ignore="Y"/>
+  <material name="pa_sign_51.png" ignore="Y"/>
+  <material name="pa_sign_52.png" ignore="Y"/>
+  <material name="pa_sign_53.png" ignore="Y"/>
+  <material name="pa_sign_54.png" ignore="Y"/>
+  <material name="pa_sign_55.png" ignore="Y"/>
+  <material name="pa_sign_56.png" ignore="Y"/>
+  <material name="pa_sign_57.png" ignore="Y"/>
+  <material name="pa_sign_58.png" ignore="Y"/>
+  <material name="pa_sign_59.png" ignore="Y"/>
+  <material name="pa_sign_60.png" ignore="Y"/>
+  <material name="pa_sign_61.png" ignore="Y"/>
+  <material name="pa_sign_62.png" ignore="Y"/>
+  <material name="pa_sign_63.png" ignore="Y"/>
+  <material name="pa_sign_64.png" ignore="Y"/>
+  <material name="pa_sign_65.png" ignore="Y"/>
+  <material name="pa_sign_66.png" ignore="Y"/>
+  <material name="pa_sign_67.png" ignore="Y"/>
+  <material name="pa_sign_68.png" ignore="Y"/>
+  <material name="pa_sign_69.png" ignore="Y"/>
+  <material name="pa_sign_70.png" ignore="Y"/>
+  <material name="pa_sign_71.png" ignore="Y"/>
+  <material name="pa_sign_72.png" ignore="Y"/>
+  <material name="pa_sign_73.png" ignore="Y"/>
+  <material name="pa_sign_74.png" ignore="Y"/>
+  <material name="pa_sign_75.png" ignore="Y"/>
+  <material name="pa_sign_76.png" ignore="Y"/>
+  <material name="pa_sign_77.png" ignore="Y"/>
+  <material name="pa_sign_78.png" ignore="Y"/>
+  <material name="pa_sign_79.png" ignore="Y"/>
+  <material name="pa_sign_80.png" ignore="Y"/>
+  <material name="pa_sign_81.png" ignore="Y"/>
+  <material name="pa_sign_82.png" ignore="Y"/>
+  <material name="pa_sign_83.png" ignore="Y"/>
+  <material name="pa_sign_84.png" ignore="Y"/>
+  <material name="pa_sign_85.png" ignore="Y"/>
+  <material name="pa_sign_86.png" ignore="Y"/>
+</materials>
