@@ -13,6 +13,7 @@
   <material name="pa_pine.png" shader="alphatest" backface-culling="n" ignore="Y"/>
   <material name="pa_railing.png" shader="alphatest" backface-culling="n"/>
   <material name="pa_balustrade.png" shader="alphatest" backface-culling="n"/>
+  <material name="pa_g_arcade.png" shader="alphatest"/>
   <material name="pa_flame.png" shader="additive" backface-culling="n" ignore="Y"/>
   <material name="pa_hedge.png" ignore="Y"/>
   <material name="pa_checker.png" ignore="Y"/>
@@ -20,6 +21,12 @@
   <material name="pa_hallsign.png" ignore="Y"/>
   <material name="pa_rail.png" ignore="Y"/>
   <material name="pa_tramway.png" ignore="Y"/>
+  <material name="pa_bollard.png" ignore="Y"/>
+  <material name="pa_chevron.png" backface-culling="n" ignore="Y"/>
+  <material name="pa_ts_ahead.png" backface-culling="n" ignore="Y"/>
+  <material name="pa_ts_walk.png" backface-culling="n" ignore="Y"/>
+  <material name="pa_ts_zone.png" shader="alphatest" backface-culling="n" ignore="Y"/>
+  <material name="pa_foliage_plum.png" shader="alphatest" backface-culling="n" ignore="Y"/>
   <material name="pa_wake.png" shader="additive" backface-culling="n" ignore="Y"/>
   <material name="pa_wheel.png" shader="alphatest"/>
   <material name="pa_bogie.png" shader="alphatest" backface-culling="n"/>
